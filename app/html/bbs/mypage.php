@@ -915,6 +915,16 @@ $my_comments_list = array_slice($my_comments_list, 0, 5);
                 <i class="fa-solid fa-chevron-right text-gray-400 text-sm"></i>
             </a>
 
+            <?php if ($is_admin === 'super') { ?>
+            <a href="<?php echo G5_BBS_URL; ?>/deploy_admin.php" class="w-full flex items-center justify-between p-4 border-b border-gray-100">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-cloud-arrow-down text-grace-green"></i>
+                    <span class="text-sm text-grace-green">배포 관리 (관리자)</span>
+                </div>
+                <i class="fa-solid fa-chevron-right text-gray-400 text-sm"></i>
+            </a>
+            <?php } ?>
+
             <a href="<?php echo G5_BBS_URL; ?>/notification_settings.php" class="w-full flex items-center justify-between p-4 border-b border-gray-100">
                 <div class="flex items-center gap-3">
                     <i class="fa-solid fa-bell text-grace-green"></i>
